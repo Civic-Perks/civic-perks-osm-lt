@@ -1,0 +1,120 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "LT",
+  "name": "Lithuania"
+ },
+ "at": "2026-12-09T16:24:26Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 137104,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 13104,
+   "bytes": 899760,
+   "south": 53.8531,
+   "north": 54.4959
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 12934,
+   "bytes": 899790,
+   "south": 54.4958,
+   "north": 54.6676
+  },
+  {
+   "file": "places/part-0003.json",
+   "count": 12696,
+   "bytes": 899739,
+   "south": 54.6675,
+   "north": 54.7147
+  },
+  {
+   "file": "places/part-0004.json",
+   "count": 12952,
+   "bytes": 899736,
+   "south": 54.7146,
+   "north": 54.8732
+  },
+  {
+   "file": "places/part-0005.json",
+   "count": 12972,
+   "bytes": 899728,
+   "south": 54.8732,
+   "north": 54.9672
+  },
+  {
+   "file": "places/part-0006.json",
+   "count": 13296,
+   "bytes": 899771,
+   "south": 54.9671,
+   "north": 55.2286
+  },
+  {
+   "file": "places/part-0007.json",
+   "count": 12965,
+   "bytes": 899781,
+   "south": 55.2285,
+   "north": 55.4237
+  },
+  {
+   "file": "places/part-0008.json",
+   "count": 12650,
+   "bytes": 899726,
+   "south": 55.4236,
+   "north": 55.6907
+  },
+  {
+   "file": "places/part-0009.json",
+   "count": 12605,
+   "bytes": 899762,
+   "south": 55.6906,
+   "north": 55.8912
+  },
+  {
+   "file": "places/part-0010.json",
+   "count": 12509,
+   "bytes": 899744,
+   "south": 55.8912,
+   "north": 56.0619
+  },
+  {
+   "file": "places/part-0011.json",
+   "count": 8421,
+   "bytes": 614398,
+   "south": 56.0618,
+   "north": 56.9123
+  }
+ ],
+ "bytes": 9611935,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
+  "count": 22563,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 12675,
+    "bytes": 899792,
+    "south": 53.8546,
+    "north": 55.4729
+   },
+   {
+    "file": "cities/part-0002.json",
+    "count": 9888,
+    "bytes": 697902,
+    "south": 55.4729,
+    "north": 56.4514
+   }
+  ],
+  "bytes": 1597694
+ },
+ "repository": "civic-perks-osm-lt",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 0
+}
