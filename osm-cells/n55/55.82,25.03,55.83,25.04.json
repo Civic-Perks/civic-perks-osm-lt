@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.82,"west":25.03,"north":55.83,"east":25.04},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3794433923",55.82731,25.03227,"Skodinys","highway/bus_stop"],["way/896003562",55.82931,25.03256,"","amenity/parking"]]}

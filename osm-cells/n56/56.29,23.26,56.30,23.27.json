@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.29,"west":23.26,"north":56.3,"east":23.27},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3812636646",56.29104,23.26058,"","public_transport/stop_position"],["node/3805446330",56.29104,23.26066,"Žadeikiai","highway/bus_stop"]]}

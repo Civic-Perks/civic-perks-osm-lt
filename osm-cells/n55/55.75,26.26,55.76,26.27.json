@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.75,"west":26.26,"north":55.76,"east":26.27},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1042034726",55.75231,26.26252,"Zarasų aerodromas","aeroway/aerodrome"],["way/546126251",55.75409,26.264,"","aeroway/runway"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.66,"west":23.64,"north":55.67,"east":23.65},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3998087610",55.66925,23.64241,"","public_transport/stop_position"],["node/3805551827",55.66929,23.64246,"Juodupiai","highway/bus_stop"]]}

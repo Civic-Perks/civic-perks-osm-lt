@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.67,"west":23.63,"north":55.68,"east":23.64},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3998087760",55.67262,23.63663,"","public_transport/stop_position"],["node/3805260181",55.67266,23.63654,"Paberžėliai","highway/bus_stop"]]}

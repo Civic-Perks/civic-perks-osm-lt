@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.03,"west":23.56,"north":55.04,"east":23.57},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3437190573",55.03102,23.56207,"","public_transport/stop_position"],["node/3805325603",55.03108,23.56212,"Pavilkijys","highway/bus_stop"]]}

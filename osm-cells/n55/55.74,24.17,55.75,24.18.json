@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.74,"west":24.17,"north":55.75,"east":24.18},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3805445781",55.74242,24.17979,"","public_transport/stop_position"],["node/2203501091",55.74247,24.17995,"Auriliškis","highway/bus_stop"]]}

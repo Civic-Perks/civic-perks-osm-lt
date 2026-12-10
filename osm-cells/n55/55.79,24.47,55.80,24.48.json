@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.79,"west":24.47,"north":55.8,"east":24.48},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7279784331",55.79103,24.47933,"","public_transport/stop_position"],["node/7279784332",55.79112,24.47929,"Naujikai","highway/bus_stop"]]}

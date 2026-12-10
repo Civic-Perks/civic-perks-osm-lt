@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.09,"west":24.03,"north":55.1,"east":24.04},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/11429106732",55.09646,24.03503,"","public_transport/stop_position"],["node/9316615515",55.09652,24.03506,"Puikoniai","highway/bus_stop"]]}

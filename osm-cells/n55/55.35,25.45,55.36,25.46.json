@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.35,"west":25.45,"north":55.36,"east":25.46},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3993127330",55.35964,25.45812,"","public_transport/stop_position"],["node/3805445375",55.35965,25.45822,"Kampai","highway/bus_stop"]]}

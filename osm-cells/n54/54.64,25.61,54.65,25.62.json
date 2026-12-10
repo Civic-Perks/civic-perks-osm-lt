@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":54.64,"west":25.61,"north":54.65,"east":25.62},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4922335604",54.64905,25.6196,"","public_transport/stop_position"],["node/2798104049",54.64912,25.6196,"Kena","highway/bus_stop"]]}

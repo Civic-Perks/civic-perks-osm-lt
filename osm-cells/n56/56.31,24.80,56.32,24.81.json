@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.31,"west":24.8,"north":56.32,"east":24.81},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3161616258",56.31561,24.80764,"","public_transport/stop_position"],["node/3805325342",56.31567,24.80766,"Latveliai","highway/bus_stop"]]}

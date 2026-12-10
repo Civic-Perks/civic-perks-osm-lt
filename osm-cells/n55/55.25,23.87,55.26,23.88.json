@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.25,"west":23.87,"north":55.26,"east":23.88},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4714953679",55.25623,23.87005,"Šingaliai","highway/bus_stop"],["way/622342057",55.25623,23.87005,"","public_transport/platform"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.67,"west":26.1,"north":55.68,"east":26.11},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5830202807",55.67608,26.10887,"","public_transport/stop_position"],["node/3736202323",55.67615,26.10883,"Durpynas","highway/bus_stop"]]}

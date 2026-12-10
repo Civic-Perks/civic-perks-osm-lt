@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.01,"west":23.51,"north":56.02,"east":23.52},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4503746059",56.01969,23.51751,"","public_transport/stop_position"],["node/3805446263",56.01972,23.51746,"Naisiai","highway/bus_stop"]]}

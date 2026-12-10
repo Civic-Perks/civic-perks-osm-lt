@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.85,"west":24.9,"north":55.86,"east":24.91},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3871421324",55.85112,24.90929,"","public_transport/stop_position"],["node/3805445511",55.85116,24.90939,"Intapai","highway/bus_stop"]]}

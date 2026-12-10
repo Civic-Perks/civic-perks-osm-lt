@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.27,"west":22.57,"north":55.28,"east":22.58},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3805445959",55.27001,22.57495,"Eimantai","highway/bus_stop"],["way/623129125",55.27001,22.57495,"","public_transport/platform"]]}

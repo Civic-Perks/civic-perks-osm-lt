@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.61,"west":25.44,"north":55.62,"east":25.45},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5830202950",55.61084,25.44198,"","public_transport/stop_position"],["node/3734697849",55.61089,25.44209,"Vainiūnai","highway/bus_stop"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.97,"west":23.43,"north":55.98,"east":23.44},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6726639779",55.97932,23.4325,"","public_transport/stop_position"],["node/5518343373",55.97936,23.43237,"Stukai","highway/bus_stop"]]}

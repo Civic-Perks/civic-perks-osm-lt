@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.75,"west":25.07,"north":55.76,"east":25.08},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3805324684",55.75,25.07684,"Nociūnai","highway/bus_stop"],["way/1563811534",55.75,25.07684,"","public_transport/platform"]]}

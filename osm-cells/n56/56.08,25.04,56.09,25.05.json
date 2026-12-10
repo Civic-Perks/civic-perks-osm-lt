@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.08,"west":25.04,"north":56.09,"east":25.05},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/619366746",56.08028,25.04404,"","public_transport/platform"],["node/5003533928",56.08032,25.04414,"","public_transport/stop_position"]]}

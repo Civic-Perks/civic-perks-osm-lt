@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.64,"west":22.83,"north":55.65,"east":22.84},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3927730235",55.64432,22.83762,"","public_transport/stop_position"],["node/3805445530",55.6444,22.83765,"Gaštynai","highway/bus_stop"]]}

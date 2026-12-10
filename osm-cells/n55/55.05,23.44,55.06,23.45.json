@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.05,"west":23.44,"north":55.06,"east":23.45},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/10197303823",55.05851,23.44948,"","public_transport/stop_position"],["node/3798308712",55.05855,23.44953,"Klangiai","highway/bus_stop"]]}

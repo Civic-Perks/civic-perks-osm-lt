@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.45,"west":21.33,"north":55.46,"east":21.34},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3805432446",55.45257,21.33991,"Sakučiai","highway/bus_stop"],["way/617576212",55.45257,21.33991,"","public_transport/platform"]]}

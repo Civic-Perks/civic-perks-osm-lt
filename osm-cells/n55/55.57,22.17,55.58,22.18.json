@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.57,"west":22.17,"north":55.58,"east":22.18},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7858005017",55.57006,22.17613,"","amenity/charging_station"],["way/210551034",55.57024,22.17638,"Baltic Petroleum","amenity/fuel"]]}

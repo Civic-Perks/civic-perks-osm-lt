@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.85,"west":24.19,"north":55.86,"east":24.2},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4176963720",55.85621,24.19983,"","public_transport/stop_position"],["node/3805260241",55.85624,24.19988,"Pazukai","highway/bus_stop"]]}

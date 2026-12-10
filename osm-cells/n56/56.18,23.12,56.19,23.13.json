@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.18,"west":23.12,"north":56.19,"east":23.13},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3817844447",56.18088,23.12372,"","public_transport/stop_position"],["node/3805445642",56.18092,23.12379,"Šakyna","highway/bus_stop"]]}

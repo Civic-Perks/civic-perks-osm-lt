@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.22,"west":25.32,"north":55.23,"east":25.33},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3829760346",55.22796,25.32074,"","public_transport/stop_position"],["node/3805445557",55.228,25.32083,"Sodėnai","highway/bus_stop"]]}
