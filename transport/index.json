@@ -1,0 +1,50 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "LT",
+  "name": "Lithuania"
+ },
+ "at": "2026-12-23T12:27:39Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 27239,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 8157,
+   "bytes": 899857,
+   "south": 53.9404,
+   "north": 54.841
+  },
+  {
+   "file": "transport/stops/part-0002.json",
+   "count": 10347,
+   "bytes": 899798,
+   "south": 54.8413,
+   "north": 55.6494
+  },
+  {
+   "file": "transport/stops/part-0003.json",
+   "count": 8735,
+   "bytes": 757721,
+   "south": 55.6495,
+   "north": 56.4642
+  }
+ ],
+ "bytes": 2557376,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 838,
+  "parts": [
+   {
+    "file": "transport/routes/part-0001.json",
+    "count": 838,
+    "bytes": 472019
+   }
+  ],
+  "bytes": 472019,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}

@@ -4,117 +4,126 @@
   "iso": "LT",
   "name": "Lithuania"
  },
- "at": "2026-12-09T16:24:26Z",
+ "at": "2026-12-23T12:27:39Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
- "count": 137104,
+ "count": 137334,
  "parts": [
   {
    "file": "places/part-0001.json",
-   "count": 13104,
-   "bytes": 899760,
+   "count": 13103,
+   "bytes": 899746,
    "south": 53.8531,
-   "north": 54.4959
+   "north": 54.4947
   },
   {
    "file": "places/part-0002.json",
-   "count": 12934,
-   "bytes": 899790,
-   "south": 54.4958,
-   "north": 54.6676
+   "count": 12936,
+   "bytes": 899745,
+   "south": 54.4946,
+   "north": 54.6674
   },
   {
    "file": "places/part-0003.json",
-   "count": 12696,
-   "bytes": 899739,
-   "south": 54.6675,
-   "north": 54.7147
+   "count": 12695,
+   "bytes": 899734,
+   "south": 54.6673,
+   "north": 54.7146
   },
   {
    "file": "places/part-0004.json",
-   "count": 12952,
-   "bytes": 899736,
-   "south": 54.7146,
-   "north": 54.8732
+   "count": 12958,
+   "bytes": 899743,
+   "south": 54.7145,
+   "north": 54.8726
   },
   {
    "file": "places/part-0005.json",
-   "count": 12972,
-   "bytes": 899728,
-   "south": 54.8732,
-   "north": 54.9672
+   "count": 12964,
+   "bytes": 899760,
+   "south": 54.8725,
+   "north": 54.9664
   },
   {
    "file": "places/part-0006.json",
-   "count": 13296,
-   "bytes": 899771,
-   "south": 54.9671,
-   "north": 55.2286
+   "count": 13299,
+   "bytes": 899772,
+   "south": 54.9663,
+   "north": 55.2272
   },
   {
    "file": "places/part-0007.json",
-   "count": 12965,
-   "bytes": 899781,
-   "south": 55.2285,
-   "north": 55.4237
+   "count": 12973,
+   "bytes": 899744,
+   "south": 55.2272,
+   "north": 55.421
   },
   {
    "file": "places/part-0008.json",
-   "count": 12650,
-   "bytes": 899726,
-   "south": 55.4236,
-   "north": 55.6907
+   "count": 12642,
+   "bytes": 899773,
+   "south": 55.4209,
+   "north": 55.6888
   },
   {
    "file": "places/part-0009.json",
-   "count": 12605,
-   "bytes": 899762,
-   "south": 55.6906,
-   "north": 55.8912
+   "count": 12614,
+   "bytes": 899749,
+   "south": 55.6887,
+   "north": 55.889
   },
   {
    "file": "places/part-0010.json",
-   "count": 12509,
-   "bytes": 899744,
-   "south": 55.8912,
-   "north": 56.0619
+   "count": 12515,
+   "bytes": 899730,
+   "south": 55.8889,
+   "north": 56.0596
   },
   {
    "file": "places/part-0011.json",
-   "count": 8421,
-   "bytes": 614398,
-   "south": 56.0618,
+   "count": 8635,
+   "bytes": 630066,
+   "south": 56.0596,
    "north": 56.9123
   }
  ],
- "bytes": 9611935,
+ "bytes": 9627562,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
   "row": "[id, lat, lon, name, kind]",
   "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
-  "count": 22563,
+  "count": 22564,
   "parts": [
    {
     "file": "cities/part-0001.json",
-    "count": 12675,
-    "bytes": 899792,
+    "count": 12673,
+    "bytes": 899743,
     "south": 53.8546,
-    "north": 55.4729
+    "north": 55.4726
    },
    {
     "file": "cities/part-0002.json",
-    "count": 9888,
-    "bytes": 697902,
-    "south": 55.4729,
+    "count": 9891,
+    "bytes": 698105,
+    "south": 55.4727,
     "north": 56.4514
    }
   ],
-  "bytes": 1597694
+  "bytes": 1597848
+ },
+ "transport": {
+  "schema": "civic-perks.osm-transport/country/1",
+  "at": "2026-12-23T12:27:39Z",
+  "count": 27239,
+  "routes": 838,
+  "parts": 3,
+  "routeParts": 1,
+  "index": "transport/index.json"
  },
  "repository": "civic-perks-osm-lt",
  "repositoryOf": 1,
  "repositoryIndex": 1,
- "cells": 29319
+ "cells": 29315
 }
